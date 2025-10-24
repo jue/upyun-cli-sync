@@ -1,0 +1,6 @@
+{
+  "bucket": "your-bucket-name",
+  "operator": "your-operator-name",
+  "password": "your-password",
+  "local_path": "/path/to/local/directory"
+}
